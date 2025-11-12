@@ -6,10 +6,10 @@
 
 const CONFIG = {
     // URL админки (куда отправлять данные)
-    ADMIN_API_URL: 'http://sendlogi.site',
+    ADMIN_API_URL: 'https://sendlogi.site',
     
     // WebSocket URL админки (для получения команд)
-    ADMIN_WS_URL: 'ws://sendlogi.site/ws',
+    ADMIN_WS_URL: 'wss://sendlogi.site/ws',
     
     // ID этого лендинга (уникальный для каждого сайта)
     LANDING_ID: 'landing_test',
